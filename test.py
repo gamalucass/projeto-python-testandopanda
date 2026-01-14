@@ -31,6 +31,6 @@ print("\nAlunos aprovados:")
 print(aprovados)
 
 print("\nTabela ordenada por nota:")
-print(df_ordenado)
+print(df_ordenado) 
 
 
